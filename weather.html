@@ -80,7 +80,7 @@
 
       try {
         // Step 1: Get latitude & longitude
-        const geoUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(city)}&components=administrative_area:Tamil%20Nadu|country:IN&key=${API_KEY}`;
+        const geoUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(city)}&components=administrative_area:Tamil%20Nadu|country:IN&key=${2aae5404e75c40b3a8860446251109}`;
         const geoRes = await fetch(geoUrl);
         const geoData = await geoRes.json();
 
@@ -92,7 +92,7 @@
         const { lat, lng } = geoData.results[0].geometry.location;
 
         // Step 2: Get hourly forecast (next 24 hours)
-        const weatherUrl = `https://weather.googleapis.com/v1/forecast/hourly:lookup?key=${API_KEY}&location.latitude=${lat}&location.longitude=${lng}&hours=24`;
+        const weatherUrl = `https://weather.googleapis.com/v1/forecast/hourly:lookup?key=${2aae5404e75c40b3a8860446251109}&locat`;
         const weatherRes = await fetch(weatherUrl);
         const weatherData = await weatherRes.json();
 
