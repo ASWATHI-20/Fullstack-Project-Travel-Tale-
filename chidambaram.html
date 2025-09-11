@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chidambaram - Travel Tale</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #1e3c72;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      text-align: left;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #2a5298;
+    }
+
+    .card-content p {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #555;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Chidambaram</h1>
+    <p>A sacred city in Tamil Nadu, famous for its grand temples, rich traditions, and cultural heritage.</p>
+  </header>
+
+  <!-- Famous Destinations -->
+  <section>
+    <h2>Famous Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="natrajar.jpg" alt="Nataraja Temple">
+        <div class="card-content">
+          <h3>Thillai Nataraja Temple</h3>
+          <p>A world-renowned temple dedicated to Lord Shiva as Nataraja – the Cosmic Dancer. Famous for its Chidambara Rahasyam and Natyanjali Dance Festival.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="pichvaram.jpg" alt="Pichavaram Mangrove">
+        <div class="card-content">
+          <h3>Pichavaram Mangrove Forest</h3>
+          <p>The second-largest mangrove forest in the world. Explore scenic boat rides through magical green water tunnels.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.jpg" alt="Sirkazhi Temple">
+        <div class="card-content">
+          <h3>Sirkazhi</h3>
+          <p>A historic temple town near Chidambaram, famous for its connection to saint Thirugnana Sambandar and Bhramapureeswarar Temple.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="bird watching at pichavaram.jpg" alt="Bird Watching Pichavaram">
+        <div class="card-content">
+          <h3>Bird Watching</h3>
+          <p>Pichavaram is a paradise for bird watchers, home to pelicans, kingfishers, and many migratory birds.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="parainga patti.jpg" alt="Parangipettai Beach">
+        <div class="card-content">
+          <h3>Parangipettai Beach</h3>
+          <p>A serene coastal destination near Chidambaram, known for its Portuguese and French colonial history and relaxing sea views.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="thillai amman.jpg" alt="Thillai Kali Temple">
+        <div class="card-content">
+          <h3>Thillai Kali Amman Temple</h3>
+          <p>A temple dedicated to Goddess Kali, located on the northern side of Chidambaram, showcasing Dravidian architecture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Chidambaram -->
+  <section>
+    <h2>About Chidambaram</h2>
+    <p class="about">
+      Chidambaram, located in Tamil Nadu, is a sacred temple town most famous for the Thillai Nataraja Temple,
+      where Lord Shiva is worshipped as the Cosmic Dancer. The city is also home to the Chidambara Rahasyam,
+      symbolizing the spiritual truth that God is everywhere. Surrounded by rich cultural traditions, ancient temples,
+      vibrant festivals like the Natyanjali Dance Festival, and natural wonders such as the Pichavaram Mangrove Forest,
+      Chidambaram is a blend of spirituality, heritage, and nature. It also serves as a gateway to nearby heritage towns
+      like Sirkazhi and Vaitheeswaran Koil.
+    </p>
+  </section>
+
+  <!-- Famous Foods -->
+  <section>
+    <h2>Famous Foods of Chidambaram</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="kaddapa.jpg" alt=""><div class="card-content"><h3>Kadappa</h3><p>A unique side dish made with moong dal, potatoes, and coconut, usually served with idli or dosa.</p></div></div>
+      <div class="card">
+        <img src="pulliyodari.jpg" alt=""><div class="card-content"><h3>Puliyodarai</h3><p>A tangy tamarind rice, often served as temple prasadam.</p></div></div>
+      <div class="card">
+        <img src="Vatha Kuzhambu.jpg" alt=""><div class="card-content"><h3>Vatha Kuzhambu</h3><p>A spicy tamarind curry made with sun-dried berries, a traditional Tamil dish.</p></div></div>
+      <div class="card"><img src="Kootu Varieties.jpg" alt=""><div class="card-content"><h3>Kothamalli Sadam</h3><p>Fragrant rice cooked with fresh coriander leaves and spices.</p></div></div>
+      <div class="card">
+        <img src="Kozhukattai.jpg" alt=""><div class="card-content"><h3>Kozhukattai</h3><p>Steamed rice dumplings with sweet or savory fillings, prepared during festivals.</p></div></div>
+      <div class="card">
+        <img src="Paruppu Payasam.jpg" alt=""><div class="card-content"><h3>Paruppu Payasam</h3><p>A sweet dish made with lentils, jaggery, and coconut milk.</p></div></div>
+      <div class="card">
+        <img src="Adai Avial.jpg" alt=""><div class="card-content"><h3>Adai Avial</h3><p>Lentil pancakes (adai) served with avial, a mixed vegetable coconut curry.</p></div></div>
+      <div class="card">
+        <img src="Idli with Sambar.jpg" alt=""><div class="card-content"><h3>Idli with Sambar</h3><p>Soft idlis paired with spicy sambar and chutneys, a South Indian staple.</p></div></div>
+      <div class="card">
+        <img src="Kootu Varieties.jpg" alt=""><div class="card-content"><h3>Kootu Varieties</h3><p>Mild coconut-based gravies with lentils and vegetables, common in Tamil feasts.</p></div></div>
+      <div class="card">
+        <img src="Filter Coffee.jpg" alt=""><div class="card-content"><h3>Filter Coffee</h3><p>Strong and aromatic South Indian filter coffee, a must-try beverage.</p></div></div>
+    </div>
+  </section>
+</body>
+</html>

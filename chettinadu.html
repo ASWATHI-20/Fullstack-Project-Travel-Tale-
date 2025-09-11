@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chettinad - Travel Tale</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: linear-gradient(to right, #8e0e00, #1f1c18);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #8e0e00;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      text-align: left;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #8e0e00;
+    }
+
+    .card-content p {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #555;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Chettinad</h1>
+    <p>Land of palatial mansions, vibrant temples, and world-famous spicy cuisine.</p>
+  </header>
+
+  <!-- About Chettinad -->
+  <section>
+    <h2>About Chettinad</h2>
+    <p class="about">
+      Chettinad, located in Tamil Nadu’s Sivaganga district, is renowned for its majestic mansions,
+      unique architecture, and mouthwatering cuisine. Home to the Nattukottai Chettiars, the region reflects
+      a blend of Indian and European styles in its palaces and temples. Known worldwide for Chettinad cuisine,
+      the land offers bold flavors, aromatic spices, and traditional hospitality, making it a cultural and culinary paradise.
+    </p>
+  </section>
+
+  <!-- Famous Destinations -->
+  <section>
+    <h2>Famous Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="Chettinad Mansions.jpg" alt="Chettinad Mansions">
+        <div class="card-content">
+          <h3>Chettinad Mansions</h3>
+          <p>Grand palatial homes built with Burma teak, Italian marble, and Belgian chandeliers, showcasing Chettinad’s heritage.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Athangudi Tiles & Palace.jpg" alt="Athangudi Tiles">
+        <div class="card-content">
+          <h3>Athangudi Tiles & Palace</h3>
+          <p>Handmade colorful tiles and heritage palaces that define the artistry of Chettinad craftsmanship.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Pillayarpatti Temple.jpg" alt="Pillayarpatti Temple">
+        <div class="card-content">
+          <h3>Pillayarpatti Temple</h3>
+          <p>One of the most famous temples in Chettinad, dedicated to Lord Karpaga Vinayagar (Ganesha).</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Chettinad Palace.jpg" alt="Chettinad Palace">
+        <div class="card-content">
+          <h3>Chettinad Palace</h3>
+          <p>Also called Kanadukathan Palace, a masterpiece blending Indian and European architecture.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Karaikudi Antique Market.jpg" alt="Karaikudi Antique Market">
+        <div class="card-content">
+          <h3>Karaikudi Antique Market</h3>
+          <p>A vibrant market where you can shop for antiques, old furniture, and traditional crafts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Famous Foods -->
+  <section>
+    <h2>Famous Foods of Chettinad</h2>
+    <div class="cards">
+      <div class="card"><img src="Chettinad Chicken.jpg" alt="Chettinad Chicken"><div class="card-content"><h3>Chettinad Chicken Curry</h3><p>Spicy chicken curry cooked with freshly ground masala, world famous for its flavor.</p></div></div>
+      <div class="card"><img src="Chettinad Mutton Chukka.jpg" alt="Mutton Chukka"><div class="card-content"><h3>Chettinad Mutton Chukka</h3><p>A dry-fried mutton dish flavored with pepper and spices.</p></div></div>
+      <div class="card"><img src="Idiyappam.jpg" alt="Idiyappam"><div class="card-content"><h3>Karaikudi Idiyappam</h3><p>String hoppers served with coconut milk or spicy kurma.</p></div></div>
+      <div class="card"><img src="Vellai Paniyaram.jpg" alt="Vellai Paniyaram"><div class="card-content"><h3>Vellai Paniyaram</h3><p>A soft, deep-fried snack made from rice batter, unique to Chettinad.</p></div></div>
+      <div class="card"><img src="Kuzhi Paniyaram.jpg" alt="Kuzhi Paniyaram"><div class="card-content"><h3>Kuzhi Paniyaram</h3><p>Dumplings made from fermented batter, available in sweet and savory forms.</p></div></div>
+      <div class="card"><img src="Kandarappam.jpg" alt="Kandarappam"><div class="card-content"><h3>Kandarappam</h3><p>A traditional Chettinad sweet made of rice flour and jaggery.</p></div></div>
+      <div class="card"><img src="Karupatti Coffee.jpg" alt="Karupatti Coffee"><div class="card-content"><h3>Karupatti Coffee</h3><p>Coffee brewed with palm jaggery for a unique taste.</p></div></div>
+      <div class="card"><img src="Chettinad Masala Dosa.jpg" alt="Masala Dosa"><div class="card-content"><h3>Chettinad Masala Dosa</h3><p>Spicy and crispy dosa stuffed with flavorful masala.</p></div></div>
+      <div class="card"><img src="Mutton Biryani.jpg" alt="Chettinad Biryani"><div class="card-content"><h3>Mutton Biryani</h3><p>A fragrant biryani cooked with bold spices, a Chettinad classic.</p></div></div>
+      <div class="card"><img src="Paruthi Paal.jpg" alt="Paruthi Paal"><div class="card-content"><h3>Paruthi Paal</h3><p>A unique Chettinad drink made from cottonseed milk and jaggery.</p></div></div>
+    </div>
+  </section>
+</body>
+</html>

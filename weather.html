@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamil Nadu Hourly Weather</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .weather-box {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      width: 600px;
+      text-align: center;
+    }
+    input {
+      width: 70%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #0078ff;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005fcc;
+    }
+    .forecast {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    .hour {
+      background: #f0f4ff;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+    .hour h4 {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="weather-box">
+    <h2>Tamil Nadu Hourly Weather Forecast</h2>
+    <input id="city" placeholder="Enter Tamil Nadu city (e.g. Madurai)" />
+    <button onclick="getHourlyForecast()">Get Hourly Forecast</button>
+    <div class="forecast" id="forecast"></div>
+  </div>
+
+  <script>
+    const API_KEY = "1042176293566-or5ich01dfb4ftbueft1oaltbp777trf.apps.googleusercontent.com"; // Replace with your Google API Key
+
+    async function getHourlyForecast() {
+      const city = document.getElementById("city").value.trim();
+      if (!city) {
+        alert("Please enter a Tamil Nadu city name");
+        return;
+      }
+
+      try {
+        // Step 1: Get latitude & longitude
+        const geoUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(city)}&components=administrative_area:Tamil%20Nadu|country:IN&key=${API_KEY}`;
+        const geoRes = await fetch(geoUrl);
+        const geoData = await geoRes.json();
+
+        if (!geoData.results.length) {
+          document.getElementById("forecast").textContent = "City not found in Tamil Nadu!";
+          return;
+        }
+
+        const { lat, lng } = geoData.results[0].geometry.location;
+
+        // Step 2: Get hourly forecast (next 24 hours)
+        const weatherUrl = `https://weather.googleapis.com/v1/forecast/hourly:lookup?key=${API_KEY}&location.latitude=${lat}&location.longitude=${lng}&hours=24`;
+        const weatherRes = await fetch(weatherUrl);
+        const weatherData = await weatherRes.json();
+
+        if (!weatherData.hourlyForecasts) {
+          document.getElementById("forecast").textContent = "Weather data not available.";
+          return;
+        }
+
+        // Step 3: Build forecast cards
+        let forecastHtml = "";
+        weatherData.hourlyForecasts.forEach(hour => {
+          const time = new Date(hour.startTime).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+          const temp = hour.temperature.value;
+          const unit = hour.temperature.unit;
+          const condition = hour.conditions ? hour.conditions.description : "Unknown";
+
+          forecastHtml += `
+            <div class="hour">
+              <h4>${time}</h4>
+              <p>🌡 ${temp} ${unit}</p>
+              <p>☁ ${condition}</p>
+            </div>
+          `;
+        });
+
+        document.getElementById("forecast").innerHTML = forecastHtml;
+
+      } catch (err) {
+        document.getElementById("forecast").textContent = "Error: " + err.message;
+      }
+    }
+  </script>
+</body>
+</html>
