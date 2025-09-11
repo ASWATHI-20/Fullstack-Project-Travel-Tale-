@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ooty - Travel Tale</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: linear-gradient(to right, #0f9b0f, #000000);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #0f9b0f;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      text-align: left;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #0f9b0f;
+    }
+
+    .card-content p {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #555;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Ooty</h1>
+    <p>The Queen of Hill Stations – rolling tea estates, serene lakes, and misty mountains.</p>
+  </header>
+
+  <!-- About Ooty -->
+  <section>
+    <h2>About Ooty</h2>
+    <p class="about">
+      Ooty (Udhagamandalam), nestled in the Nilgiri Hills of Tamil Nadu, is one of India’s most famous hill stations.
+      Known as the "Queen of Hills," it enchants visitors with lush tea gardens, scenic lakes, pine forests, and colonial charm.
+      A perfect getaway for nature lovers and adventure seekers, Ooty offers cool weather, breathtaking views, and rich cultural heritage.
+    </p>
+  </section>
+
+  <!-- Famous Destinations -->
+  <section>
+    <h2>Famous Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="ooty lake.jpg" alt="Ooty Lake">
+        <div class="card-content">
+          <h3>Ooty Lake</h3>
+          <p>A serene lake surrounded by eucalyptus trees, perfect for boating and picnics.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="botantical garden.jpg" alt="Botanical Garden">
+        <div class="card-content">
+          <h3>Botanical Garden</h3>
+          <p>Sprawling 55-acre garden featuring rare plants, flowers, and a fossilized tree over 20 million years old.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="nilgiris railway.jpg" alt="Nilgiri Railway">
+        <div class="card-content">
+          <h3>Nilgiri Mountain Railway</h3>
+          <p>A UNESCO World Heritage toy train that winds through tea estates, tunnels, and bridges.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="doddabetta.jpg" alt="Doddabetta Peak">
+        <div class="card-content">
+          <h3>Doddabetta Peak</h3>
+          <p>The highest peak in the Nilgiris offering panoramic views of the valley and tea plantations.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="rose garden.jpg" alt="Rose Garden">
+        <div class="card-content">
+          <h3>Rose Garden</h3>
+          <p>Home to over 20,000 varieties of roses, a colorful paradise for flower lovers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Famous Foods of Ooty</h2>
+    <div class="cards">
+      <div class="card"><img src="ooty chocolate.jpg" alt="Ooty Chocolates"><div class="card-content"><h3>Homemade Chocolates</h3><p>Ooty’s signature treat, available in milk, dark, fruit, and nut varieties.</p></div></div>
+      <div class="card"><img src="ooty tea.jpg" alt="Ooty Tea"><div class="card-content"><h3>Nilgiri Tea</h3><p>Aromatic and refreshing tea grown in the misty plantations of Ooty.</p></div></div>
+      <div class="card"><img src="varkey.jpg" alt="Ooty Varkey"><div class="card-content"><h3>Ooty Varkey</h3><p>A crunchy baked snack made from wheat and semolina, unique to Ooty.</p></div></div>
+      <div class="card"><img src="strawberry.jpg" alt="Ooty Strawberries"><div class="card-content"><h3>Fresh Strawberries</h3><p>Locally grown juicy strawberries, often turned into jams and desserts.</p></div></div>
+      <div class="card"><img src="breadomlette.jpg" alt="Bread Omelette"><div class="card-content"><h3>Bread Omelette</h3><p>A popular street food in Ooty, served hot and spicy with chutney.</p></div></div>
+      <div class="card"><img src="carrot halwa.jpg" alt="Carrot Halwa"><div class="card-content"><h3>Nilgiri Carrot Halwa</h3><p>A sweet dish made with fresh carrots from the Nilgiri farms.</p></div></div>
+    </div>
+  </section>
+</body>
+</html>
