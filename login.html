@@ -20,25 +20,51 @@
 
     <div class="input-box">
       <i class="fa fa-user"></i>
-      <input type="text" placeholder="username">
+      <input type="text" id="username" placeholder="username">
     </div>
 
     <div class="input-box">
       <i class="fa fa-lock"></i>
-      <input type="password" placeholder="password">
+      <input type="password" id="password" placeholder="password">
     </div>
 
     <div class="options">
-      <label><input type="checkbox"> Remember me</label>
+      <label><input type="checkbox" id="remember"> Remember me</label>
       <a href="#">forgot password</a>
     </div>
 
-    <button class="btn">submit</button>
+    <button class="btn" onclick="login()">Submit</button>
+    <p id="message" style="color:red; margin-top:10px;"></p>
   </div>
+
   <!-- Decorative circles -->
-<div class="circle2"></div>
-<div class="circle3"></div>
+  <div class="circle2"></div>
+  <div class="circle3"></div>
 
+  <!-- JavaScript -->
+  <script>
+    function login() {
+      // Get input values
+      let username = document.getElementById("username").value.trim();
+      let password = document.getElementById("password").value.trim();
+      let message = document.getElementById("message");
 
+      // Check if fields are empty
+      if (username === "" || password === "") {
+        message.style.color = "red";
+        message.innerText = "Please enter username and password.";
+        return;
+      }
+
+      // Example check (you can replace this with real authentication)
+      if (username === "admin" && password === "1234") {
+        message.style.color = "green";
+        message.innerText = "Login successful!";
+      } else {
+        message.style.color = "red";
+        message.innerText = "Invalid username or password.";
+      }
+    }
+  </script>
 </body>
 </html>
