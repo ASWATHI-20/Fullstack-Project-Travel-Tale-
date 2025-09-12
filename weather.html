@@ -69,7 +69,7 @@
   </div>
 
   <script>
-    const API_KEY = "1042176293566-or5ich01dfb4ftbueft1oaltbp777trf.apps.googleusercontent.com"; // Replace with your Google API Key
+    const API_KEY = "2aae5404e75c40b3a8860446251109"; // Your WeatherAPI key
 
     async function getHourlyForecast() {
       const city = document.getElementById("city").value.trim();
@@ -79,41 +79,29 @@
       }
 
       try {
-        // Step 1: Get latitude & longitude
-        const geoUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(city)}&components=administrative_area:Tamil%20Nadu|country:IN&key=${2aae5404e75c40b3a8860446251109}`;
-        const geoRes = await fetch(geoUrl);
-        const geoData = await geoRes.json();
+        // Step 1: Fetch forecast from WeatherAPI
+        const url = `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${encodeURIComponent(city)},Tamil Nadu,India&days=1&aqi=no&alerts=no`;
+        const res = await fetch(url);
+        const data = await res.json();
 
-        if (!geoData.results.length) {
-          document.getElementById("forecast").textContent = "City not found in Tamil Nadu!";
-          return;
-        }
-
-        const { lat, lng } = geoData.results[0].geometry.location;
-
-        // Step 2: Get hourly forecast (next 24 hours)
-        const weatherUrl = `https://weather.googleapis.com/v1/forecast/hourly:lookup?key=${2aae5404e75c40b3a8860446251109}&locat`;
-        const weatherRes = await fetch(weatherUrl);
-        const weatherData = await weatherRes.json();
-
-        if (!weatherData.hourlyForecasts) {
+        if (!data.forecast) {
           document.getElementById("forecast").textContent = "Weather data not available.";
           return;
         }
 
-        // Step 3: Build forecast cards
+        // Step 2: Build forecast cards
         let forecastHtml = "";
-        weatherData.hourlyForecasts.forEach(hour => {
-          const time = new Date(hour.startTime).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
-          const temp = hour.temperature.value;
-          const unit = hour.temperature.unit;
-          const condition = hour.conditions ? hour.conditions.description : "Unknown";
+        data.forecast.forecastday[0].hour.forEach(hour => {
+          const time = new Date(hour.time).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+          const temp = hour.temp_c;
+          const condition = hour.condition.text;
+          const icon = hour.condition.icon;
 
           forecastHtml += `
             <div class="hour">
               <h4>${time}</h4>
-              <p>🌡 ${temp} ${unit}</p>
-              <p>☁ ${condition}</p>
+              <p>🌡 ${temp} °C</p>
+              <p><img src="https:${icon}" alt="icon" width="32"> ${condition}</p>
             </div>
           `;
         });
