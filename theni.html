@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theni - Travel Tale</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: linear-gradient(to right, #800000, #A52A2A);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #800000;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      text-align: left;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #800000;
+    }
+
+    .card-content p {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #555;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Theni</h1>
+    <p>The Gateway to High Ranges – Nature, Waterfalls & Spice Valleys.</p>
+  </header>
+
+  <!-- About Theni -->
+  <section>
+    <h2>About Theni</h2>
+    <p class="about">
+      Theni, located in the foothills of the Western Ghats in Tamil Nadu, is a district rich in natural beauty, 
+      agriculture, and tradition. Known as the “Second Manchester of South India,” it is surrounded by lush 
+      green valleys, spice plantations, waterfalls, and rivers. Famous for its cardamom and grape cultivation, 
+      Theni is also a popular gateway to hill stations like Kodaikanal and Munnar. 
+      The district is adorned with scenic dams, gushing waterfalls, and spiritual temples, making it 
+      a perfect mix of nature, adventure, and culture. With its pleasant climate and breathtaking landscapes, 
+      Theni is a must-visit destination for travelers seeking peace, spirituality, and a touch of rural charm.
+    </p>
+  </section>
+
+  <!-- Famous Destinations -->
+  <section>
+    <h2>Famous Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="Vaigai Dam.jpg" alt="Vaigai Dam">
+        <div class="card-content">
+          <h3>Vaigai Dam</h3>
+          <p>A massive dam on the Vaigai River, surrounded by scenic hills and gardens, perfect for picnics.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Suruli Falls.jpg" alt="Suruli Falls">
+        <div class="card-content">
+          <h3>Suruli Falls</h3>
+          <p>A 150-feet perennial waterfall nestled amidst thick forests, famous for its medicinal value.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Meghamalai.jpg" alt="Meghamalai">
+        <div class="card-content">
+          <h3>Meghamalai</h3>
+          <p>A hill station known as “High Wavy Mountains,” filled with tea estates, wildlife, and misty weather.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Chinna Suruli Falls.jpg" alt="Chinna Suruli Falls">
+        <div class="card-content">
+          <h3>Chinna Suruli Falls</h3>
+          <p>A smaller yet stunning waterfall originating from Meghamalai ranges, ideal for nature lovers.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Kumbakkarai Falls.jpg" alt="Kumbakkarai Falls">
+        <div class="card-content">
+          <h3>Kumbakkarai Falls</h3>
+          <p>A beautiful cascade in the Western Ghats, known for trekking and relaxing in natural pools.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Bodinayakanur.jpg" alt="Bodinayakanur">
+        <div class="card-content">
+          <h3>Bodinayakanur</h3>
+          <p>Called the “Cardamom Capital of India,” famous for spice plantations and breathtaking landscapes.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Theerthamalai Temple.jpg" alt="Theerthamalai Temple">
+        <div class="card-content">
+          <h3>Theerthamalai Temple</h3>
+          <p>A spiritual site in Theni, attracting devotees for its religious significance and scenic surroundings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Famous Foods -->
+  <section>
+    <h2>Famous Foods of Theni</h2>
+    <div class="cards">
+      <div class="card"><img src="Theni Idli with Poondu Chutney.jpg" alt="Idli with Garlic Chutney"><div class="card-content"><h3>Theni Idli with Poondu Chutney</h3><p>Soft idlis served with spicy garlic chutney, a local breakfast favorite.</p></div></div>
+      <div class="card"><img src="Aatu Kari Kulambu.jpg" alt="Goat Curry"><div class="card-content"><h3>Aatu Kari Kulambu</h3><p>A traditional goat curry prepared with rich coconut and village spices.</p></div></div>
+      <div class="card"><img src="Nandu Rasam.jpg" alt="Crab Soup"><div class="card-content"><h3>Nandu Rasam</h3><p>A spicy, peppery crab soup known for its medicinal properties.</p></div></div>
+      <div class="card"><img src="Ragi Dosai.jpg" alt="Ragi Dosa"><div class="card-content"><h3>Ragi Dosai</h3><p>A healthy finger millet dosa, crispy and filling, served with chutney.</p></div></div>
+      <div class="card"><img src="Theni Kozhi Roast.jpg" alt="Chicken Roast"><div class="card-content"><h3>Theni Kozhi Roast</h3><p>A spicy country chicken roast slow-cooked with authentic masala.</p></div></div>
+      <div class="card"><img src="Paruppu Urundai Kulambu.jpg" alt="Lentil Balls Curry"><div class="card-content"><h3>Paruppu Urundai Kulambu</h3><p>Lentil dumplings cooked in a tangy tamarind-based curry.</p></div></div>
+      <div class="card"><img src="Vatha Kuzhambu.jpg" alt="Vatha Kuzhambu"><div class="card-content"><h3>Vatha Kuzhambu</h3><p>A tamarind-based gravy cooked with dried berries and spices.</p></div></div>
+      <div class="card"><img src="Uppu Kari.jpg" alt="Dry Mutton Fry"><div class="card-content"><h3>Uppu Kari</h3><p>A traditional dry-fried mutton dish, simple yet flavorful.</p></div></div>
+      <div class="card"><img src="Then Mittai.jpg" alt="Then Mittai Sweet"><div class="card-content"><h3>Then Mittai</h3><p>A famous pink-colored sweet, crunchy outside and soft inside.</p></div></div>
+      <div class="card"><img src="Karupatti Coffee.jpg" alt="Palm Jaggery Coffee"><div class="card-content"><h3>Palm Jaggery Coffee</h3><p>A healthy coffee prepared with palm jaggery instead of sugar.</p></div></div>
+    </div>
+  </section>
+</body>
+</html>

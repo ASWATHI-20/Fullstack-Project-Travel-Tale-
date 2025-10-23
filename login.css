@@ -1,0 +1,129 @@
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  align-items: center;       /* Center vertically */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background circles */
+.circle1, .circle2, .circle3 {
+  position: absolute;
+  border-radius: 50%;
+}
+
+/* Darker blue small circle */
+.circle1 {
+  width: 220px;
+  height: 220px;
+  bottom: -20px;
+  right: 180px;
+  background: rgba(43, 109, 146, 0.8);
+}
+
+/* Medium blue bigger circle */
+.circle2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: 40px;
+  background: rgba(43, 109, 146, 0.5);
+}
+
+/* Lighter blue largest circle */
+.circle3 {
+  width: 380px;
+  height: 380px;
+  bottom: -160px;
+  right: -60px;
+  background: rgba(43, 109, 146, 0.3);
+}
+
+
+/* Login container */
+.login-container {
+  width: 400px;
+  padding: 40px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+/* Login heading */
+.login-container h2 {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Input fields */
+.input-box {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  background: #f5f5f5;
+  border-radius: 30px;
+  padding: 10px 15px;
+}
+
+.input-box i {
+  font-size: 18px;
+  margin-right: 10px;
+  color: #000;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  background: none;
+  flex: 1;
+  font-size: 16px;
+  color: #666;
+}
+
+/* Remember me + forgot password */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: 10px 0 20px 0;
+}
+
+.options input {
+  margin-right: 5px;
+}
+
+.options a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* Submit button */
+.btn {
+  background: #2b6d92;
+  color: #fff;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1e4d66;
+}
+
+/* Logo in top-left */
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
